@@ -1,0 +1,16 @@
+{
+  "name": "arabic-video-factory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "One content file in, one 1080x1080 Arabic explainer video out. HyperFrames + Cairo + Egyptian voiceover.",
+  "scripts": {
+    "make": "node scripts/make.mjs content/post3.json",
+    "build": "node scripts/build.mjs content/post3.json",
+    "check": "npx --yes hyperframes@0.10.20 check",
+    "preview": "npx --yes hyperframes@0.10.20 preview"
+  },
+  "engines": {
+    "node": ">=22.19"
+  }
+}

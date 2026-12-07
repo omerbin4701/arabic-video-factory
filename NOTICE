@@ -1,0 +1,24 @@
+Third-party notices
+===================
+
+HyperFrames
+-----------
+This project renders video with HyperFrames, an open-source HTML/CSS/JS to
+MP4 engine by HeyGen: https://github.com/heygen-com/hyperframes
+License: Apache License 2.0.
+HyperFrames is used as an external CLI (npx hyperframes@0.10.20). No
+HyperFrames source code is copied into this repository, and no HeyGen account,
+API key or paid service is required to render locally.
+
+Cairo font
+----------
+Cairo is licensed under the SIL Open Font License, Version 1.1.
+Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo).
+The font is not stored in this repository; scripts/build.mjs downloads it into
+assets/fonts/ on first run. The full license text is kept in
+assets/fonts/OFL.txt.
+
+GSAP
+----
+Animations use GSAP from the public CDN (https://gsap.com), loaded by the
+composition at render time.

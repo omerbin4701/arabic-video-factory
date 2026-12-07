@@ -1,0 +1,81 @@
+{
+  "id": "post3_ai_questions",
+  "brand": {
+    "title": "أسئلة المراجعة بالذكاء الاصطناعي",
+    "kicker": "أسئلة المراجعة بالذكاء الاصطناعي",
+    "signature": "مصطفى الصعيدي",
+    "hashtag": "#الصعيدي_AI"
+  },
+  "audio_dir": "assets/audio/post3",
+  "intro": {
+    "title_lines": ["أسئلة المراجعة"],
+    "subtitle": "الذكاء الاصطناعي يجهّز المسودة",
+    "badge": "٤ خطوات",
+    "audio": "01_intro.wav",
+    "audio_pad": 0.25,
+    "duration": 5.0,
+    "narration": "ببتجهز أسئلة مراجعة لدرس؟ خد الفكرة دي."
+  },
+  "steps": [
+    {
+      "label": "الخطوة ١",
+      "title_lines": ["نص الدرس من الكتاب", "أو صورة الصفحة"],
+      "block": { "type": "documents" },
+      "caption": "ابدأ بالنص زي ما هو",
+      "audio": "02_step1.wav",
+      "audio_pad": 0.25,
+      "duration": 5.8,
+      "narration": "أول حاجة، خد نص الدرس زي ما هو من الكتاب أو صورة الصفحة بالموبايل."
+    },
+    {
+      "label": "الخطوة ٢",
+      "title_lines": ["اطلب عشرة أسئلة اختيار", "من متعدد مع نموذج إجابة"],
+      "block": {
+        "type": "quiz",
+        "lesson_label": "نص الدرس",
+        "answer_label": "مع نموذج إجابة",
+        "questions_label": "عشرة أسئلة"
+      },
+      "caption": "الأداة تجهّز المسودة الأولى",
+      "audio": "03_step2.wav",
+      "audio_pad": 0.25,
+      "duration": 7.2,
+      "narration": "وبعدين، أطلب من أداة الذكاء الاصطناعي عشرة أسئلة اختيار من متعدد ومعاهم نموذج إجابة."
+    },
+    {
+      "label": "الخطوة ٣",
+      "title_lines": ["راجع إنت بنفسك", "شيل الغلط، صحّح، وزوّد سؤال"],
+      "block": {
+        "type": "review",
+        "rows": [
+          { "text": "سؤال تمام", "icon": "check", "color": "ink" },
+          { "text": "سؤال غلط", "icon": "cross", "color": "muted" },
+          { "text": "صياغة أوضح", "icon": "pencil", "color": "gold" },
+          { "text": "سؤال جديد من عندي", "icon": "plus", "color": "cyan" }
+        ]
+      },
+      "caption": "المسودة للأداة، والمراجعة ليك",
+      "audio": "04_step3.wav",
+      "audio_pad": 0.25,
+      "duration": 7.2,
+      "narration": "وهنا الشغل الحقيقي، راجع أنت، شيل السؤال الغلط، صحح الصياغة، وزود سؤال من عندك."
+    },
+    {
+      "label": "الخطوة ٤",
+      "title_lines": ["وقت أقل في التجهيز", "ومساحة أكبر للمراجعة والشرح"],
+      "block": { "type": "clock" },
+      "caption": "ده اللي بتكسبه من الطريقة دي",
+      "audio": "05_step4.wav",
+      "audio_pad": 0.25,
+      "duration": 6.0,
+      "narration": "النتيجة، وقت أقل في التجهيز ومساحة أكبر للمراجعة والشرح."
+    }
+  ],
+  "outro": {
+    "title_lines": ["وإنت بتجهّز", "أسئلة المراجعة إزاي؟"],
+    "audio": "06_outro.wav",
+    "audio_pad": 1.2,
+    "duration": 6.4,
+    "narration": "وأنت بتجهز أسئلة المراجعة ازاي؟"
+  }
+}

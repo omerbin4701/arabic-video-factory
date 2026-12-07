@@ -1,0 +1,222 @@
+<template id="scene-06-template">
+  <div data-composition-id="scene-06" data-width="1080" data-height="1080" data-duration="7.46">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+  [data-composition-id="scene-06"] {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1080px;
+    overflow: hidden;
+    font-family: "Cairo", sans-serif;
+    direction: rtl;
+    -webkit-font-smoothing: antialiased;
+  }
+  [data-composition-id="scene-06"] * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  [data-composition-id="scene-06"] .bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 50% 52%, rgba(26,44,80,.95) 0%, rgba(18,40,72,0) 62%),
+      linear-gradient(180deg, #0A162C 0%, #122848 92%);
+  }
+
+  /* الصندوق */
+  [data-composition-id="scene-06"] .box {
+    position: absolute; left: 86px; top: 146px; width: 908px; height: 695px;
+    border-radius: 30px; background: #0D2343;
+    border: 2px solid #38608A;
+  }
+  [data-composition-id="scene-06"] .pill {
+    position: absolute; right: 60px; top: 40px; height: 62px; padding: 0 34px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 31px; border: 2px solid #38608A;
+    color: #5DD2E6; font-size: 30px; font-weight: 600; white-space: nowrap;
+  }
+
+  /* العنوان: سطر أبيض + سطر ذهبي، محاذاة يمين */
+  [data-composition-id="scene-06"] .title {
+    position: absolute; right: 64px; top: 141px; text-align: right;
+    font-size: 58px; font-weight: 800; line-height: 73px; white-space: nowrap;
+  }
+  [data-composition-id="scene-06"] .line { display: block; white-space: nowrap; }
+  [data-composition-id="scene-06"] .l1 { color: #F4F8FA; }
+  [data-composition-id="scene-06"] .l2 { color: #E9C05F; }
+  [data-composition-id="scene-06"] .w { display: inline-block; white-space: pre; }
+
+  [data-composition-id="scene-06"] .caption {
+    position: absolute; left: 0; top: 918px; width: 1080px; text-align: center;
+    font-size: 38px; font-weight: 500; line-height: 1.3; color: #84C5D6;
+  }
+
+  /* ---------- المشهد الافتتاحي ---------- */
+  [data-composition-id="scene-06"] .intro-icon { position: absolute; left: 458px; top: 250px; width: 170px; height: 150px; }
+  [data-composition-id="scene-06"] .intro-title {
+    position: absolute; left: 0; top: 500px; width: 1080px; text-align: center;
+    font-size: 93px; font-weight: 800; line-height: 1.1; color: #F4F8FA;
+  }
+  [data-composition-id="scene-06"] .intro-sub {
+    position: absolute; left: 0; top: 622px; width: 1080px; text-align: center;
+    font-size: 40px; font-weight: 600; line-height: 1.2; color: #5DD2E6;
+  }
+  [data-composition-id="scene-06"] .badge {
+    position: absolute; left: 0; top: 671px; width: 1080px; display: flex; justify-content: center;
+  }
+  [data-composition-id="scene-06"] .badge span {
+    display: inline-flex; align-items: center; justify-content: center;
+    height: 78px; padding: 0 34px; border-radius: 39px;
+    border: 2px solid #E9C05F; color: #E9C05F;
+    font-size: 35px; font-weight: 600;
+  }
+
+  /* ---------- الخاتمة ---------- */
+  [data-composition-id="scene-06"] .outro-title {
+    position: absolute; left: 0; top: 372px; width: 1080px; text-align: center;
+    font-size: 71px; font-weight: 800; line-height: 92px; color: #F4F8FA;
+  }
+  [data-composition-id="scene-06"] .outro-title .line { white-space: nowrap; }
+  [data-composition-id="scene-06"] .divider {
+    position: absolute; left: 430px; top: 611px; width: 220px; height: 3px;
+    background: #38608A; border-radius: 2px;
+  }
+  [data-composition-id="scene-06"] .signature {
+    position: absolute; left: 0; top: 681px; width: 1080px; text-align: center;
+    font-size: 44px; font-weight: 800; color: #F4F8FA;
+  }
+  [data-composition-id="scene-06"] .hashtag {
+    position: absolute; left: 0; top: 768px; width: 1080px; text-align: center;
+    font-size: 44px; font-weight: 800; color: #E9C05F; direction: rtl;
+  }
+  [data-composition-id="scene-06"] .spark { position: absolute; display: block; line-height: 0; }
+  [data-composition-id="scene-06"] .sp-1 { left: 232px; top: 302px; }
+  [data-composition-id="scene-06"] .sp-2 { left: 812px; top: 432px; }
+  [data-composition-id="scene-06"] .sp-3 { left: 195px; top: 620px; }
+  [data-composition-id="scene-06"] .sp-4 { left: 846px; top: 686px; }
+
+  /* ---------- الرسمة: ورقة + موبايل ---------- */
+  [data-composition-id="scene-06"] .art { position: absolute; left: 0; top: 0; width: 1080px; height: 1080px; }
+  [data-composition-id="scene-06"] .doc {
+    position: absolute; left: 278px; top: 522px; width: 350px; height: 286px;
+    border-radius: 18px; background: #0B1B33; border: 2px solid #2E5C8A;
+  }
+  [data-composition-id="scene-06"] .doc-line { position: absolute; left: 34px; height: 9px; border-radius: 5px; background: #9BA9BC; }
+  [data-composition-id="scene-06"] .phone {
+    position: absolute; left: 622px; top: 574px; width: 150px; height: 240px;
+    border-radius: 24px; border: 2px solid #E9C05F;
+  }
+  [data-composition-id="scene-06"] .phone-screen {
+    position: absolute; left: 14px; top: 30px; right: 14px; bottom: 26px;
+    border-radius: 10px; background: #1E4E7E; border: 2px solid #2AA0C0;
+  }
+  [data-composition-id="scene-06"] .phone-speaker { position: absolute; left: 34%; top: 13px; width: 32%; height: 6px; border-radius: 3px; background: #E9C05F; }
+  [data-composition-id="scene-06"] .phone-home { position: absolute; left: 32%; bottom: 11px; width: 36%; height: 5px; border-radius: 3px; background: #E9C05F; }
+  [data-composition-id="scene-06"] .phone-line { position: absolute; left: 22px; right: 22px; height: 8px; border-radius: 4px; background: #9BA9BC; }
+  [data-composition-id="scene-06"] .cam {
+    position: absolute; left: 741px; top: 555px; width: 54px; height: 54px;
+    border-radius: 50%; background: #0A162C; border: 3px solid #E9C05F;
+  }
+  [data-composition-id="scene-06"] .cam-body { position: absolute; left: 12px; top: 17px; width: 28px; height: 20px; border-radius: 4px; border: 2px solid #E9C05F; }
+  [data-composition-id="scene-06"] .cam-lens { position: absolute; left: 19px; top: 22px; width: 13px; height: 12px; border-radius: 50%; border: 2px solid #E9C05F; }
+
+  /* ---------- الرسمة: كارت الأداة ---------- */
+  [data-composition-id="scene-06"] .quiz {
+    position: absolute; left: 150px; top: 520px; width: 780px; height: 296px;
+    border-radius: 22px; background: #0B1B33; border: 2px solid #2E5C8A;
+  }
+  [data-composition-id="scene-06"] .quiz-dots { position: absolute; right: 26px; top: 20px; display: flex; gap: 8px; }
+  [data-composition-id="scene-06"] .quiz-dots i { width: 10px; height: 10px; border-radius: 50%; background: #2E5C8A; }
+  [data-composition-id="scene-06"] .quiz-spark { position: absolute; left: 24px; top: 16px; }
+  [data-composition-id="scene-06"] .quiz-right { position: absolute; right: 28px; top: 62px; width: 292px; display: flex; flex-direction: column; gap: 24px; }
+  [data-composition-id="scene-06"] .pill-solid {
+    height: 66px; border-radius: 12px; background: #1E4E7E; border: 2px solid #2AA0C0;
+    display: flex; align-items: center; justify-content: center;
+    color: #F4F8FA; font-size: 30px; font-weight: 700;
+  }
+  [data-composition-id="scene-06"] .pill-outline {
+    height: 66px; border-radius: 12px; border: 2px solid #2AA0C0;
+    display: flex; align-items: center; justify-content: center;
+    color: #5DD2E6; font-size: 28px; font-weight: 600;
+  }
+  [data-composition-id="scene-06"] .quiz-left {
+    position: absolute; right: 342px; top: 56px; width: 300px; height: 226px;
+    border-radius: 16px; border: 2px solid #2E5C8A;
+  }
+  [data-composition-id="scene-06"] .quiz-title {
+    position: absolute; right: 0; top: 18px; width: 100%; text-align: center;
+    color: #5DD2E6; font-size: 28px; font-weight: 600;
+  }
+  [data-composition-id="scene-06"] .quiz-row { position: absolute; right: 26px; display: flex; align-items: center; gap: 18px; }
+  [data-composition-id="scene-06"] .quiz-num {
+    width: 30px; height: 30px; border-radius: 50%; border: 2px solid #9BA9BC;
+    display: flex; align-items: center; justify-content: center;
+    color: #F4F8FA; font-size: 19px; font-weight: 600;
+  }
+  [data-composition-id="scene-06"] .quiz-bar { height: 7px; border-radius: 4px; background: #9BA9BC; }
+
+  /* ---------- الرسمة: خطوات المراجعة ---------- */
+  [data-composition-id="scene-06"] .review { position: absolute; left: 180px; top: 508px; width: 720px; display: flex; flex-direction: column; gap: 14px; }
+  [data-composition-id="scene-06"] .review-row {
+    height: 52px; border-radius: 12px; background: #0B1B33; border: 2px solid #24405F;
+    display: flex; align-items: center; justify-content: flex-start; gap: 16px; padding: 0 16px;
+  }
+  [data-composition-id="scene-06"] .review-text { font-size: 30px; font-weight: 600; }
+  [data-composition-id="scene-06"] .t-ink { color: #F4F8FA; }
+  [data-composition-id="scene-06"] .t-muted { color: #84C5D6; }
+  [data-composition-id="scene-06"] .t-gold { color: #E9C05F; }
+  [data-composition-id="scene-06"] .t-cyan { color: #5DD2E6; }
+  [data-composition-id="scene-06"] .ico {
+    width: 30px; height: 30px; border-radius: 8px; border: 2px solid currentColor;
+    display: flex; align-items: center; justify-content: center; flex: 0 0 auto;
+  }
+
+  /* ---------- الرسمة: ساعة + مستند ---------- */
+  [data-composition-id="scene-06"] .clock { position: absolute; left: 174px; top: 588px; width: 160px; height: 160px; border-radius: 50%; border: 4px solid #5DD2E6; }
+  [data-composition-id="scene-06"] .hand { position: absolute; left: 50%; top: 50%; transform-origin: 0 50%; border-radius: 3px; }
+  [data-composition-id="scene-06"] .h-hour { width: 42px; height: 7px; background: #F4F8FA; transform: rotate(-90deg); }
+  [data-composition-id="scene-06"] .h-min { width: 56px; height: 7px; background: #F4F8FA; transform: rotate(30deg); }
+  [data-composition-id="scene-06"] .h-sec { width: 38px; height: 4px; background: #E9C05F; transform: rotate(150deg); }
+  [data-composition-id="scene-06"] .arrow { position: absolute; left: 368px; top: 638px; }
+  [data-composition-id="scene-06"] .sheet {
+    position: absolute; left: 552px; top: 538px; width: 348px; height: 260px;
+    border-radius: 16px; background: #0B1B33; border: 2px solid #E9C05F;
+  }
+  [data-composition-id="scene-06"] .sheet-div { position: absolute; left: 50%; top: 16px; bottom: 16px; width: 2px; background: #E9C05F; }
+  [data-composition-id="scene-06"] .sheet-line { position: absolute; height: 9px; border-radius: 5px; background: #9BA9BC; width: 96px; }
+  [data-composition-id="scene-06"] .sheet-spark { position: absolute; left: 320px; top: 4px; }
+</style>
+    
+    <div class="bg"></div>
+    <div class="outro-title"><span class="line"><span class="w">وإنت</span> <span class="w">بتجهّز</span></span><span class="line"><span class="w">أسئلة</span> <span class="w">المراجعة</span> <span class="w">إزاي؟</span></span></div>
+    <span class="spark sp-1" style="width:38px;height:38px"><svg width="38" height="38" viewBox="0 0 100 100" fill="none">
+    <path d="M50 0 L66 34 L100 50 L66 66 L50 100 L34 66 L0 50 L34 34 Z" fill="#5DD2E6"/>
+  </svg></span>
+    <span class="spark sp-2" style="width:26px;height:26px"><svg width="26" height="26" viewBox="0 0 100 100" fill="none">
+    <path d="M50 0 L66 34 L100 50 L66 66 L50 100 L34 66 L0 50 L34 34 Z" fill="#E9C05F"/>
+  </svg></span>
+    <span class="spark sp-3" style="width:20px;height:20px"><svg width="20" height="20" viewBox="0 0 100 100" fill="none">
+    <path d="M50 0 L66 34 L100 50 L66 66 L50 100 L34 66 L0 50 L34 34 Z" fill="#E9C05F"/>
+  </svg></span>
+    <span class="spark sp-4" style="width:28px;height:28px"><svg width="28" height="28" viewBox="0 0 100 100" fill="none">
+    <path d="M50 0 L66 34 L100 50 L66 66 L50 100 L34 66 L0 50 L34 34 Z" fill="#5DD2E6"/>
+  </svg></span>
+    <div class="divider"></div>
+    <div class="signature">مصطفى الصعيدي</div>
+    <div class="hashtag">#الصعيدي_AI</div>
+  
+    <script>
+      (function () {
+        var R = '[data-composition-id="scene-06"]';
+        function q(sel) { return document.querySelectorAll(R + " " + sel); }
+        var tl = gsap.timeline({ paused: true });
+        tl.fromTo(q(".outro-title .w"), { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.07, ease: "power3.out" }, 0.05);
+        tl.fromTo(q(".spark"), { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.5, stagger: 0.08, ease: "power2.out" }, 0.1);
+        tl.fromTo(q(".divider"), { opacity: 0, scaleX: 0.2 }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "power2.out" }, 0.35);
+        tl.fromTo(q(".signature"), { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.45);
+        tl.fromTo(q(".hashtag"), { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.55);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["scene-06"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </div>
+</template>
